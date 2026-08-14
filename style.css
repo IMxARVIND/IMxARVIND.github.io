@@ -34,3 +34,12 @@ footer{text-align:center;padding:30px 7%;border-top:1px solid var(--line);color:
 @media(max-width:560px){.section{padding:75px 6%}.hero{padding:60px 6%}.hero-card{padding:28px}.skills-grid,.creative-grid{grid-template-columns:1fr}.project-card{grid-template-columns:1fr;gap:10px}.project-title-row{align-items:flex-start;flex-direction:column}h1{letter-spacing:-2px}}
 
 @media(max-width:560px){.profile-photo{height:330px}}
+
+.featured-skill{border-color:#4c3b78;background:linear-gradient(145deg,#171426,#11141c)}
+.learning-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.learning-card{padding:28px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.learning-card span{color:var(--accent2);font-size:12px;font-weight:800}
+.learning-card h3{margin:12px 0 8px}
+.learning-card p{color:var(--muted);font-size:14px}
+@media(max-width:850px){.learning-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.learning-grid{grid-template-columns:1fr}}
